@@ -46,55 +46,55 @@
       <rect
         x="25.00"
         y="45"
-        width="324.74"
+        width="314.54"
         height="8"
         fill="#e34c26"
       />
     
       <rect
-        x="349.74"
+        x="339.54"
         y="45"
-        width="228.13"
+        width="250.79"
         height="8"
         fill="#b07219"
       />
     
       <rect
-        x="577.87"
+        x="590.34"
         y="45"
-        width="161.76"
+        width="156.68"
         height="8"
         fill="#f1e05a"
       />
     
       <rect
-        x="739.63"
+        x="747.02"
         y="45"
-        width="135.79"
+        width="131.53"
         height="8"
         fill="#003066"
       />
     
       <rect
-        x="875.42"
+        x="878.55"
         y="45"
-        width="94.92"
+        width="91.94"
         height="8"
         fill="#663399"
       />
     
       <rect
-        x="970.34"
+        x="970.49"
         y="45"
-        width="3.45"
+        width="3.34"
         height="8"
         fill="#3572A5"
       />
     
       <rect
-        x="973.79"
+        x="973.83"
         y="45"
-        width="1.21"
+        width="1.17"
         height="8"
         fill="#f34b7d"
       />
@@ -117,7 +117,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >HTML 34.18%</text>
+        >HTML 33.11%</text>
       </g>
     
       <g transform="translate(262.50, 80)">
@@ -135,7 +135,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >Java 24.01%</text>
+        >Java 26.40%</text>
       </g>
     
       <g transform="translate(500.00, 80)">
@@ -153,7 +153,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >JavaScript 17.03%</text>
+        >JavaScript 16.49%</text>
       </g>
     
       <g transform="translate(737.50, 80)">
@@ -171,7 +171,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >Jupyter Notebook 14.29%</text>
+        >Jupyter Notebook 13.85%</text>
       </g>
     
       <g transform="translate(25.00, 108)">
@@ -189,7 +189,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >CSS 9.99%</text>
+        >CSS 9.68%</text>
       </g>
     
       <g transform="translate(262.50, 108)">
@@ -207,7 +207,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >Python 0.36%</text>
+        >Python 0.35%</text>
       </g>
     
       <g transform="translate(500.00, 108)">
@@ -225,7 +225,7 @@
           font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif"
           font-size="11"
           font-weight="600"
-        >C++ 0.13%</text>
+        >C++ 0.12%</text>
       </g>
     
 
